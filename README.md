@@ -6,6 +6,9 @@ Third-year B.Tech student in Mechanical Engineering at IIT Kanpur. I work on mac
 
 ### Projects
 
+**[Summary Refiner](https://github.com/Kuru222/summary-refiner)** · Python, PyTorch, Hugging Face<br>
+Finds and corrects factual errors in summaries written by language models. On the SummEval benchmark, its score agreed with expert ratings of factual consistency better than ROUGE, BLEU or BARTScore. It still misses most real hallucinations, and the page shows by how much.
+
 **[ISTVT for Deepfake Detection](https://github.com/Kuru222/ISTVT-for-Deepfake-Detection)** · Python, PyTorch<br>
 A reproduction of a 2023 research paper: a video transformer that looks for deepfakes across space and time. It reached 0.91 validation AUROC and 83% accuracy on a FaceForensics++ subset.
 
@@ -17,6 +20,9 @@ Prices options with the Black-Scholes formula, a Fast Fourier Transform and Mont
 
 **[Forecasting Stock Volatility](https://github.com/Kuru222/Forecasting-Stock-Volatility-Using-ML)** · Python, LSTM, GARCH<br>
 Compares a neural network with a standard statistical model on ten years of Apple prices, and explains where the comparison falls short.
+
+**[Personal OS Prototypes](https://github.com/Kuru222/personal-os-prototypes)** · Python, Kotlin<br>
+Two parts of a personal assistant: a pipeline that turns call recordings into transcripts, summaries and tasks, and an Android app that keeps a private timeline of locations and notifications.
 
 ### Experience
 
