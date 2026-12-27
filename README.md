@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Gaurav
 
-<!--
-**Kuru222/Kuru222** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year B.Tech student in Mechanical Engineering at IIT Kanpur. I work on machine learning, language models and simulation, and I'm interested in how the same tools are used in financial markets and risk.
 
-Here are some ideas to get you started:
+<img src="physarum.gif" width="300" align="right" alt="10,000 simulated slime mould agents forming a network of trails">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+
+**[ISTVT for Deepfake Detection](https://github.com/Kuru222/ISTVT-for-Deepfake-Detection)** · Python, PyTorch<br>
+A reproduction of a 2023 research paper: a video transformer that looks for deepfakes across space and time. It reached 0.91 validation AUROC and 83% accuracy on a FaceForensics++ subset.
+
+**[Physarum Engine](https://github.com/Kuru222/Physarum-Engine)** · C++17, OpenGL, CMake<br>
+10,000 agents follow each other's trails on a 1024 × 1024 grid, and a network appears that nobody programmed. The animation here is its output.
+
+**[Algorithmic Option Pricing](https://github.com/Kuru222/Algorithmic-Option-Pricing)** · Python, NumPy, SciPy<br>
+Prices options with the Black-Scholes formula, a Fast Fourier Transform and Monte Carlo simulation, and checks that the three agree.
+
+**[Forecasting Stock Volatility](https://github.com/Kuru222/Forecasting-Stock-Volatility-Using-ML)** · Python, LSTM, GARCH<br>
+Compares a neural network with a standard statistical model on ten years of Apple prices, and explains where the comparison falls short.
+
+### Experience
+
+- **Founder's Office ML Intern, Twinamics** (summer 2026): speech-to-text and language model prototypes in Python, and an Android prototype in Kotlin.
+- **NLP research, Bharat Nirman Labs** (summer 2026): checking LLM-written summaries for factual errors.
+
+### Tools
+
+Python, C++, C, SQL · PyTorch, Hugging Face Transformers, NumPy, Pandas, OpenCV · Git, CMake, FastAPI
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/gaurav-ghotar-704325346/)
